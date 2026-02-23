@@ -58,7 +58,7 @@
 }
 
 .hero__image-overlay{
-    @apply absolute -right-1/4 bg-hero-bg bg-repeat-round -z-10 w-full h-[590px] overflow-hidden;
+    @apply absolute -right-1/4 bg-repeat-round -z-10 w-full h-[590px] overflow-hidden;
 }
 @media (min-width:1280px){
     .hero__image-overlay{

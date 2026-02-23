@@ -1,6 +1,10 @@
 import Hero from './Hero';
-import CustomeButton from './CustomeButton';
+import NavBar from './NavBar';
+import Footer from './Footer';
+import CustomButton from './CustomButton';
 export {
     Hero,
-    CustomeButton,
+    CustomButton,
+    NavBar,
+    Footer,
 };
