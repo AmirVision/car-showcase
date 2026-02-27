@@ -1,9 +1,9 @@
 "use client"
 import React from "react";
 import image from 'next/image';
-import {CustomeButtonProps} from "@/types";
+import {CustomButtonProps} from "@/types";
 
-const CustomButton = ({title, btnType, containerStyles, handleClick}: CustomeButtonProps) => {
+const CustomButton = ({title, btnType, containerStyles, handleClick}: CustomButtonProps) => {
     return (
         <>
             <button
